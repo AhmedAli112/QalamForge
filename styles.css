@@ -1,0 +1,51 @@
+:root {
+  --bg: #171616;
+  --panel: #232222;
+  --text: #f2efea;
+  --muted: #b4afa7;
+  --accent: #a9814f;
+  --paper: #ece2d0;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  font-family: Inter, Segoe UI, Arial, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top, #2a2828, var(--bg));
+}
+.app-shell { height: 100%; display: grid; grid-template-rows: auto 1fr; }
+.toolbar {
+  background: rgba(26, 26, 26, 0.95);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  padding: 10px 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+.brand h1 { margin: 0; font-size: 1.1rem; }
+.brand p { margin: 2px 0 0; color: var(--muted); font-size: 0.8rem; }
+.controls { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+label { font-size: 0.8rem; color: var(--muted); display:flex; gap: 6px; align-items:center; }
+button {
+  border: 1px solid rgba(255,255,255,0.14);
+  background: #2f2d2d;
+  color: var(--text);
+  border-radius: 8px;
+  padding: 7px 10px;
+  cursor: pointer;
+}
+button:hover { border-color: var(--accent); }
+.canvas-wrap {
+  padding: 14px;
+  display: flex;
+}
+#paintCanvas {
+  width: 100%;
+  height: 100%;
+  border-radius: 14px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.35);
+  touch-action: none;
+  background: var(--paper);
+}
